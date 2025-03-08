@@ -3,10 +3,9 @@
 2. Imágenes sobre los diseños creados (papel/tablero) sobre las tecnologías a usar
 
    ![Prototipo](https://github.com/user-attachments/assets/f7c364ea-01b7-4e45-843c-eac03a1246ce)
-   ![Diseño papel 1](https://github.com/user-attachments/assets/34cab701-4970-4569-bbda-4c622c2f5d40)
    ![Diseño papel 2](https://github.com/user-attachments/assets/6247387c-884a-46c1-bdff-fcb6c36a019c)
    ![Diseño papel 3](https://github.com/user-attachments/assets/af790f5c-02d1-4f11-aea7-12ebf7850144)
-
+   ![Tablero](https://github.com/user-attachments/assets/00d53a25-e379-4b7e-b3ea-c9e46a4c72dc)
 
 3. Diseño de PCB en KiCad (teniendo presente el siguiente contenido):
 
