@@ -29,6 +29,6 @@ Debido a las limitaciones de costos relacionados con la implementación del proy
 
 ## Cronograma:
 
-
+![](Imagenes/Cronograma.jpg)
 
 
