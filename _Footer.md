@@ -59,3 +59,13 @@ while True:
         print("error")
         pass  # Ignora errores para evitar interrupciones en la ejecución
 
+###Sensor de Flujo
+from machine import Pin
+import time
+
+while True:
+    
+ 
+    flujo = p2.value()
+    time.sleep(3)
+    print(flujo)
