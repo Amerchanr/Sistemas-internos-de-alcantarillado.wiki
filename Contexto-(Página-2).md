@@ -29,5 +29,5 @@ Debido a las limitaciones de costos relacionados con la implementación del proy
 
 ## Cronograma:
 
-![](Imagenes/cronos.jpg)
+![cronos](https://github.com/user-attachments/assets/b023c510-52f6-4ae3-a99c-4dbec5743724)
 
