@@ -16,6 +16,22 @@ distancia1 = HCSR04(4, 16)         # Sensor de distancia
 
 distancia4 = HCSR04(19, 18)
 
+### Relé
+
+import machine
+import time 
+
+# Definir el pin del relé (cambia el número según tu conexión)
+rele = machine.Pin(2, machine.Pin.OUT)
+
+while True:
+  print("Encendiendo relé")
+  rele.value(1)  # Activa el relé
+  time.sleep(5)  # Espera 2 segundos
+  print("Apagando relé")
+  rele.value(0)  # Desactiva el relé
+  time.sleep(5)  # Espera 2 segundos
+
 
 while True:
     ultra1 = distancia1.distance_cm()
