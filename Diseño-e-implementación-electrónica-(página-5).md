@@ -9,9 +9,9 @@
 
 # 3. Diseño de PCB en KiCad (teniendo presente el siguiente contenido):
 
-   Diseño esquemático del circuito en pdf y png
+## Diseño esquemático del circuito en pdf y png
       
-      ![Esquemático](https://github.com/user-attachments/assets/f9597a5b-f19b-4df0-8ae0-9688e256692d)
+### ![Esquemático](https://github.com/user-attachments/assets/f9597a5b-f19b-4df0-8ae0-9688e256692d)
 
    Diseño de PCB layout (imagen del ruteo)
 
