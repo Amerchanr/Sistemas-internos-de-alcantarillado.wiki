@@ -41,5 +41,21 @@ while True:
     promedio=((ultra1+ultra4)/2)
     print(ultra1, ultra4,promedio)
     time.sleep(3)
+### Sensor de temperatura
 
+from time import sleep
+from machine import Pin
+import dht
+
+sensor_dht = dht.DHT11(Pin(27))
+
+while True:
+    sleep(3)
+    try:
+        sensor_dht.measure()
+        temperatura = sensor_dht.temperature()
+        print(temperatura)  # Imprime solo el valor de la temperatura
+    except OSError:
+        print("error")
+        pass  # Ignora errores para evitar interrupciones en la ejecución
 
