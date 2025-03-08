@@ -9,7 +9,7 @@ Por otra parte en los pozos también se encuentran unos flotadores que son una p
 
 Sumado a esto, estos métodos de control son un poco eficientes debido a su corta vida útil y que estos no pueden ser monitoreados a distancia lo cual para la época en la que estamos los hace poco prácticos y eficientes aparte de que a largo plazo pueden representar un gasto mayor por la compra y cambios de estos.
 
-## Objetivos
+## Objetivos:
 
 ### Objetivo General:
 
@@ -23,33 +23,11 @@ Plantear un sistema de monitoreo y control encargado de proteger la integridad d
 
 3. Verificar la confiabilidad de cada uno de los datos registrados por los componentes del sistema, para brindar un servicio adecuado a los encargados y responsables.
 
-## Alcance
+## Alcance:
 
 Debido a las limitaciones de costos relacionados con la implementación del proyecto a escala industrial, se realizará un prototipo a menor escala que permitirá comprobar la funcionalidad del sistema y verificar su viabilidad.
 
-## Cronograma
-
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d7c044f5-7fff-ea3d-891d-f2ed0b95c024"><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
-No | ACTIVIDAD | Duración de la Actividad (En semanas)
--- | -- | --
-Duración de desarrollo de proyecto
-1 | 2 | 3 | 4 | 5 | 6
-1 | Investigación y formulación |   |   |   |   |   |  
-2 | Correcciones |   |   |   |   |   |  
-3 | Diseño Prototipo |   |   |   |   |   |  
-4 | Diseño Algoritmo |   |   |   |   |   |  
-5 | Construcción Prototipo |   |   |   |   |   |  
-6 | Prueba sensores |   |   |   |   |   |  
-7 | Corrección de Diseño |   |   |   |   |   |  
-8 | Prototipo Final |   |   |   |   |   |  
-9 | Documentación |   |   |   |   |   |  
-10 | Diseño Presentación Final |   |   |   |   |   |  
-
-</div><br /></b><!--EndFragment-->
-</body>
-</html>
+## Cronograma:
 
 
 
